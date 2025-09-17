@@ -3,7 +3,7 @@
     private static void Main(string[] args)
     {
       
-        Console.Write("  Ingrese orden de la matriz: ");
+        Console.Write("     Ingrese orden de la matriz: ");
         var n = int.Parse(Console.ReadLine()!);
 
         int[,] matriz = new int[n, n];
